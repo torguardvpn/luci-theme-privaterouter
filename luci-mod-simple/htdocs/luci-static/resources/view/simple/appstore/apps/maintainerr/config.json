@@ -10,13 +10,13 @@
   "category": "Media",
   "port": 8030,
   "url_suffix": "",
-  "image": "ghcr.io/jorenn92/maintainerr:2.19.0",
-  "version": "2.19.0",
+  "image": "ghcr.io/maintainerr/maintainerr:3.33.0",
+  "version": "3.33.0",
   "arch": [
     "arm64",
     "amd64"
   ],
   "form_fields": [],
-  "source": "https://github.com/jorenn92/Maintainerr",
+  "source": "https://github.com/Maintainerr/Maintainerr",
   "author": "jorenn92"
 }
