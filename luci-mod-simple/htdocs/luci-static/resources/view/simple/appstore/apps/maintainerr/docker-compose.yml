@@ -1,6 +1,6 @@
 services:
   maintainerr:
-    image: ghcr.io/jorenn92/maintainerr:2.19.0
+    image: ghcr.io/maintainerr/maintainerr:3.33.0
     container_name: maintainerr
     volumes:
       - {{CONFIG}}/maintainerr/config:/opt/data
